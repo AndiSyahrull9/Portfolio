@@ -1,0 +1,6 @@
+{
+  "name": "Andi Syahrul — Portofolio 3D",
+  "description": "Website portofolio personal 3D interaktif Andi Syahrul, Mahasiswa Manajemen Bisnis UNPAM Serang yang berfokus pada AI, IT, dan AI Agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,220 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-obsidian: #050816;
+  --color-obsidian-elevated: #0b1120;
+  --color-electric: #38bdf8;
+  --color-cyan-bright: #22d3ee;
+  --color-indigo-glow: #6366f1;
+  --color-violet-soft: #a855f7;
+}
+
+:root {
+  color-scheme: dark;
+  --accent-primary: #38bdf8;
+  --accent-secondary: #6366f1;
+  --accent-glow: rgba(56, 189, 248, 0.28);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #050816;
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: radial-gradient(
+      ellipse 85% 65% at 50% 0%,
+      rgba(99, 102, 241, 0.14),
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse 60% 50% at 85% 85%,
+      rgba(168, 85, 247, 0.1),
+      transparent 60%
+    ),
+    linear-gradient(180deg, #050816 0%, #070d1e 48%, #0b1120 100%);
+  color: #f8fafc;
+  min-height: 100vh;
+  overflow-x: clip;
+  margin: 0;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Shimmering cyber-executive gradient headline */
+@keyframes shimmerGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.hero-shimmer-text {
+  background-image: linear-gradient(
+    110deg,
+    #f8fafc 0%,
+    #e0f2fe 22%,
+    #38bdf8 46%,
+    #818cf8 66%,
+    #c084fc 84%,
+    #f8fafc 100%
+  );
+  background-size: 240% 240%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmerGradient 7.5s ease-in-out infinite;
+}
+
+/* Alive indicator dot inside the hero focus badge */
+@keyframes indicatorPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.7);
+  }
+  50% {
+    transform: scale(1.12);
+    opacity: 0.9;
+    box-shadow: 0 0 0 7px rgba(56, 189, 248, 0);
+  }
+}
+
+.status-dot-alive {
+  animation: indicatorPulse 2.4s ease-in-out infinite;
+}
+
+/* Subtle staggered idle float for 3D cards */
+@keyframes idleFloatA {
+  0%,
+  100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes idleFloatB {
+  0%,
+  100% {
+    transform: translate3d(0, -2px, 0);
+  }
+  50% {
+    transform: translate3d(0, 5px, 0);
+  }
+}
+
+@keyframes idleFloatC {
+  0%,
+  100% {
+    transform: translate3d(0, 1px, 0);
+  }
+  50% {
+    transform: translate3d(0, -7px, 0);
+  }
+}
+
+.float-a {
+  animation: idleFloatA 6.8s ease-in-out infinite;
+}
+
+.float-b {
+  animation: idleFloatB 7.6s ease-in-out infinite;
+}
+
+.float-c {
+  animation: idleFloatC 6.2s ease-in-out infinite;
+}
+
+/* Glassmorphism surfaces: keep sharp translucent fills everywhere; apply
+   GPU backdrop-blur only when not on software WebGL so rendering stays fast */
+.cyber-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(11, 18, 38, 0.86) 0%,
+    rgba(6, 10, 24, 0.8) 100%
+  );
+  box-shadow:
+    0 24px 60px -18px rgba(2, 6, 23, 0.9),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.14),
+    inset 0 -1px 0 0 rgba(56, 189, 248, 0.1);
+}
+
+html[data-software-gl="false"] .cyber-glass {
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.cyber-glass-subtle {
+  background: linear-gradient(
+    145deg,
+    rgba(12, 20, 42, 0.84) 0%,
+    rgba(6, 11, 24, 0.76) 100%
+  );
+  box-shadow:
+    0 18px 40px -16px rgba(2, 6, 23, 0.82),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+}
+
+html[data-software-gl="false"] .cyber-glass-subtle {
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Smooth float pauses during pointer interaction so clicks never miss */
+.float-a:hover,
+.float-a:focus-within,
+.float-b:hover,
+.float-b:focus-within,
+.float-c:hover,
+.float-c:focus-within {
+  animation-play-state: paused;
+}
+
+/* Toast entrance animation */
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 14px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+.toast-enter {
+  animation: toastIn 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Subtle custom focus rings for accessibility */
+.cyber-focus:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-shimmer-text,
+  .status-dot-alive,
+  .float-a,
+  .float-b,
+  .float-c {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,57 @@
+Buatkan website portofolio personal 1 halaman yang singkat, futuristik, berkelas eksekutif, dan SANGAT INTERAKTIF dengan animasi 3D WebGL (Three.js) yang terus bergerak halus—jangan terlihat datar, statis, atau polosan.
+
+ATURAN TEKNIS PENTING:
+- Murni aplikasi frontend visual (HTML/React, Tailwind CSS, Three.js, Lucide Icons).
+- DILARANG menggunakan Gemini API, @google/genai, API key, backend, atau panggilan API eksternal apa pun agar berjalan 100% gratis dan instan tanpa error.
+- Gunakan Bahasa Indonesia yang natural dan profesional untuk seluruh teks tampilan.
+
+=== DATA DIRI (TAMPILKAN RINGKAS & RAPI) ===
+- Nama: Andi Syahrul
+- Tanggal Lahir: 27 September 2007
+- Pendidikan: Mahasiswa Manajemen Bisnis, Universitas Pamulang (UNPAM) Serang
+- Fokus Keahlian: AI, IT & AI Agent
+- Email: ndiisyyhrull12@gmail.com
+- WhatsApp: 0895341761868 (link langsung: https://wa.me/62895341761868)
+
+=== SKILL UTAMA (CUKUP 3 KARTU, SINGKAT & PADAT) ===
+1. AI — Pemanfaatan teknologi kecerdasan buatan dan prompt engineering untuk produktivitas serta solusi digital modern.
+2. IT — Pengelolaan sistem teknologi informasi, pemecahan masalah teknis, dan efisiensi operasional digital.
+3. AI Agent — Perancangan asisten AI cerdas dan otomasi alur kerja untuk membantu tugas bisnis lebih cepat.
+
+=== KONSEP VISUAL & ANIMASI 3D (WAJIB HIDUP & HALUS) ===
+- Tema & Warna Cyber-Executive: Latar gelap obsidian (#050816 bergradasi halus ke #0B1120), teks utama putih bersih (#F8FAFC), teks sekunder abu terang (#94A3B8), dengan aksen cahaya neon elegan: Biru Elektrik (#38BDF8), Indigo (#6366F1), dan Ungu Halus (#A855F7).
+- Tipografi: Space Grotesk untuk judul besar dan Plus Jakarta Sans / Inter untuk teks isi agar tegas dan mudah dibaca.
+- SCENE 3D INTERAKTIF FULL-SCREEN (Three.js WebGL di latar belakang yang menyatu dengan konten):
+  1. Objek Utama "AI Neural Core": Struktur icosahedron wireframe bercahaya dengan inti kristal geometris di dalamnya yang terus berputar 3D, berdenyut pelan, dan bergeser posisi halus mengikuti scroll.
+  2. Cincin Orbit 3D: 3 cincin geometris miring dengan partikel bercahaya yang mengorbit inti 3D pada sumbu dan kecepatan berbeda.
+  3. Ruang Partikel Neural: Ratusan titik bintang/node bercahaya di ruang kedalaman 3D yang bergerak bebas dan membentuk efek parallax nyata.
+  4. Kontrol Interaktif: Kamera 3D bergerak mulus mengikuti posisi kursor mouse di desktop, merespons geseran sentuhan jari di layar HP, dan berotasi halus saat halaman digulir.
+- EFEK KARTU 3D BERLAPIS (GLASSMORPHISM):
+  1. Semua kartu menggunakan kaca gelap transparan (backdrop-blur), tepi border gradasi cahaya halus, dan efek bayangan mendalam.
+  2. Interactive 3D Tilt: Saat kursor diarahkan ke kartu, kartu miring secara 3D mengikuti sudut kursor, memunculkan kilau cahaya spotlight di posisi kursor, dan elemen di dalamnya (ikon & teks) terlihat memiliki kedalaman (translateZ).
+  3. Idle Floating: Gerakan mengambang naik-turun sangat halus dengan ritme berbeda agar layar selalu terasa hidup meski kursor diam.
+- SINKRONISASI KARTU SKILL KE SCENE 3D (FITUR UNGGULAN):
+  Saat pengunjung mengarahkan kursor atau mengklik salah satu kartu skill, warna pencahayaan dan kecepatan rotasi objek 3D "AI Neural Core" di belakang layar ikut bertransisi mulus:
+  - Hover/Klik "AI" -> Nuansa Biru Elektrik (#38BDF8) dengan rotasi dinamis.
+  - Hover/Klik "IT" -> Nuansa Cyan Terang (#22D3EE) dengan pola orbit presisi.
+  - Hover/Klik "AI Agent" -> Nuansa Ungu Indigo (#A855F7) dengan denyut inti lebih cepat.
+
+=== STRUKTUR HALAMAN RINGKAS (TANPA MENU RIBET, TANPA STUDI KASUS, TANPA CHATBOT) ===
+1. Hero & Kartu Profil 3D:
+   - Badge status bercahaya dengan titik indikator hidup: "AI • IT • AI Agent"
+   - Nama besar "Andi Syahrul" dengan efek teks gradasi cahaya yang berkilau perlahan.
+   - 1 kalimat singkat di bawah nama: "Mahasiswa Manajemen Bisnis UNPAM Serang yang berfokus pada pengembangan AI, solusi IT, dan AI Agent."
+   - 2 tombol aksi futuristik dengan efek hover glow:
+     a. "Hubungi WhatsApp" (membuka https://wa.me/62895341761868 di tab baru)
+     b. "Kirim Email" (mailto:ndiisyyhrull12@gmail.com)
+   - Kartu Data Diri 3D (grid 2x2 ringkas & rapi) menampilkan ikon + info: Tanggal Lahir, Pendidikan, Email (dilengkapi tombol salin 1 klik dengan notifikasi toast "Tersalin!"), dan WhatsApp (dilengkapi tombol salin 1 klik).
+2. Seksi Skill 3D (3 Kartu Sejajar):
+   - Judul singkat: "Keahlian Utama" + keterangan kecil "Arahkan kursor atau sentuh kartu untuk mengubah mode 3D".
+   - 3 kartu 3D sejajar untuk AI, IT, dan AI Agent yang terhubung langsung dengan perubahan warna & gerak objek 3D di latar belakang.
+3. Footer Minimalis:
+   - Satu baris bersih: "© 2026 Andi Syahrul" dan petunjuk kecil "Gerakkan kursor / sentuh layar untuk berinteraksi dengan ruang 3D".
+
+=== STANDAR PERFORMA & RESPONSIVITAS ===
+- Pastikan seluruh teks memiliki kontras tajam dan nyaman dibaca di atas animasi 3D.
+- Batasi devicePixelRatio maksimal 2 dan jaga jumlah partikel agar animasi tetap mulus 60fps di laptop maupun layar HP (tanpa horizontal scroll).
+- Pastikan seluruh komponen bersih dari error console maupun error TypeScript/build.
